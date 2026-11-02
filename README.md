@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/virtux712-beep/Aurora-Music/releases"><img src="https://img.shields.io/github/v/release/virtux712-beep/Aurora-Music" alt="最新版本" /></a>
   <a href="https://github.com/virtux712-beep/Aurora-Music/releases"><img src="https://img.shields.io/github/downloads/virtux712-beep/Aurora-Music/total" alt="下载量" /></a>
-  <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88"><img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC-v0.4.0%20%E7%A8%B3%E5%AE%9A%E7%89%88-2ea44f" alt="当前版本 v0.4.0 稳定版" /></a>
+  <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88"><img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC-v0.4.2%20%E5%8D%87%E7%BA%A7%E7%89%88-2ea44f" alt="当前版本 v0.4.2 升级版" /></a>
   <img src="https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-brightgreen" alt="npm audit 0 漏洞" />
   <img src="https://img.shields.io/badge/Electron-34-47848F?logo=electron&logoColor=white" alt="Electron 34" />
   <img src="https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white" alt="Vue 3" />
@@ -47,13 +47,13 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 当前版本 | **v0.4.0 稳定版**（2026-10-31 发布） |
-| 版本历程 | 共 5 个公开版本：v0.1.0（2026-09-18 首发）→ v0.2.0 → v0.3.0 → v0.3.1 → v0.4.0 |
+| 当前版本 | **v0.4.2 升级版 · 无界沉浸版**（2026-11-02 发布） |
+| 版本历程 | 共 7 个公开版本：v0.1.0（2026-09-18 首发）→ v0.2.0 → v0.3.0 → v0.3.1 → v0.4.0 → v0.4.1 → v0.4.2 |
 | 支持平台 | Windows 10 / 11（x64），提供安装版与便携版 |
 | 安装包体积 | 安装版约 82 MB · 便携版约 82 MB · 源码包约 2.1 MB |
 | 技术栈 | Electron 34 · Vue 3 · TypeScript 5 · SQLite |
 | 功能完整度 | 52 / 52（功能状态全绿） |
-| 质量基线 | 源码回归 295/295 × 3 轮 · npm audit 0 漏洞（v0.4.0 实测） |
+| 质量基线 | 包体 smoke 套件 301 项 · 窗口控制专项 3/3（v0.4.2 实测） · npm audit 0 漏洞（v0.4.0 实测） |
 | 发布通道 | GitHub Releases（仅此官方渠道） |
 | 反馈渠道 | [Issues](https://github.com/virtux712-beep/Aurora-Music/issues)（Bug 报告 / 功能请求模板） |
 
@@ -140,17 +140,18 @@
 
 ## ⬇️ 下载
 
-当前版本 **v0.4.0 稳定版**（2026-10-31），适用于 Windows 10 / 11（x64）：
+当前版本 **v0.4.2 升级版 · 无界沉浸版**（2026-11-02），适用于 Windows 10 / 11（x64）：
 
 | 版本 | 说明 | 下载 |
 | --- | --- | --- |
-| **安装版** | NSIS 安装程序，推荐日常使用（约 82 MB） | [Aurora-Music-Setup-0.4.0-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/Aurora-Music-Setup-0.4.0-x64.exe) |
-| **便携版** | 免安装绿色版，双击即用（约 82 MB） | [Aurora-Music-Portable-0.4.0-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/Aurora-Music-Portable-0.4.0-x64.exe) |
-| **源码包** | 完整源码打包（约 2.1 MB） | [Aurora-Music-0.4.0-source.zip](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/Aurora-Music-0.4.0-source.zip) |
-| **使用手册** | v0.4.0 随发布附带的用户手册 | [USER-GUIDE-0.4.0.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/USER-GUIDE-0.4.0.md) |
-| **发布说明** | v0.4.0 随发布附带的完整说明 | [RELEASE-NOTES-0.4.0.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/RELEASE-NOTES-0.4.0.md) |
+| **安装版** | NSIS 安装程序，推荐日常使用（约 82 MB） | [Aurora-Music-Setup-0.4.2-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Setup-0.4.2-x64.exe) |
+| **便携版** | 免安装绿色版，双击即用（约 82 MB） | [Aurora-Music-Portable-0.4.2-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Portable-0.4.2-x64.exe) |
+| **源码包** | 完整源码打包（约 2.2 MB） | [Aurora-Music-0.4.2-source.zip](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-0.4.2-source.zip) |
+| **校验文件** | 本版随发布附带，可比对 SHA-256 确认文件完整 | [SHA256SUMS.txt](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/SHA256SUMS.txt) |
+| **使用手册** | v0.4.2 随发布附带的用户手册 | [USER-GUIDE-0.4.2.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/USER-GUIDE-0.4.2.md) |
+| **发布说明** | v0.4.2 随发布附带的完整说明 | [RELEASE-NOTES-0.4.2.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/RELEASE-NOTES-0.4.2.md) |
 
-历史版本（v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0）见 [Releases](https://github.com/virtux712-beep/Aurora-Music/releases)；各版本的特色对比见下方 [🧭 版本特色](#-版本特色)。
+历史版本（v0.4.1 / v0.4.0 / v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0）见 [Releases](https://github.com/virtux712-beep/Aurora-Music/releases)；各版本的特色对比见下方 [🧭 版本特色](#-版本特色)。
 
 ## 🚀 三步开始
 
@@ -164,17 +165,42 @@
 
 ## 🧭 版本特色
 
-五个公开版本，一条清晰的演进线：先把功能做全（v0.1.0–v0.2.0），再把视觉做透（v0.3.0–v0.3.1），最后把可靠性收口（v0.4.0）。
+七个公开版本，一条清晰的演进线：先把功能做全（v0.1.0–v0.2.0），再把视觉做透（v0.3.0–v0.3.1），然后把可靠性收口（v0.4.0）、在线体验做实（v0.4.1），最后让窗口边界消失（v0.4.2）。
 
 | 版本 | 发布日期 | 主题 | 状态 |
 | --- | --- | --- | --- |
-| **v0.4.0** | 2026-10-31 | 播放可靠性与稳定性收口 | **稳定版 · 当前版本** |
+| **v0.4.2** | 2026-11-02 | 无界沉浸：窗口控制消失术 | **升级版 · 当前版本** |
+| **v0.4.1** | 2026-11-02 | 在线音乐体验与播放可靠性 | 稳定版 |
+| **v0.4.0** | 2026-10-31 | 播放可靠性与稳定性收口 | 稳定版 |
 | **v0.3.1** | 2026-10-31 | 视觉一致性收口 | 稳定版 |
 | **v0.3.0** | 2026-10-30 | 视觉与主题 2.0 | 原候选版，已由 v0.3.1 收口 |
 | **v0.2.0** | 2026-10-29 | 迷你播放器与可访问性 | 稳定版 |
 | **v0.1.0** | 2026-09-18 | 首个公开版本 | 稳定版 |
 
 <details open>
+<summary><b>v0.4.2 升级版 · 无界沉浸</b>（2026-11-02）— <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88">发布页</a></summary>
+
+- **窗口消失术**：播放详情页默认隐藏最小化 / 最大化 / 关闭按钮；鼠标移入顶部 36px 全宽透明热区，控制按钮 180ms 淡入，移出淡出，键盘 focus 同样可见；关闭按钮 hover 使用 Windows 红色
+- **窗口能力不打折**：自定义拖动（受信任 IPC + 帧节流 + 屏幕工作区边界限制）、双击热区最大化 / 还原、最大化状态实时同步、关闭仍走关闭到托盘——不是去掉窗口能力，而是让它该出现时才出现
+- **播放详情页最后一段质感**：歌曲信息胶囊加宽（标题 14px / 歌手 11px）、制作人员名单最大阅读宽度 720px、播放栏字号分级、完整 tooltip、进度条与音量条键盘焦点环、未知元数据中文兜底
+- **统一舞台色彩**：窗口区域、播放详情页、底部播放栏共享同一套 night-stage 色彩逻辑，从顶部到底部是同一个播放空间
+- **质量**：包体 smoke 套件 301 项，窗口控制专项 3/3 通过（按钮默认隐藏、热区浮现、IPC 真实最大化 / 还原）；smoke:theme 91/91、smoke:visual 88/88、check:a11y 8/8、release:verify 6/6
+
+</details>
+
+<details>
+<summary><b>v0.4.1 稳定版 · 在线音乐体验</b>（2026-11-02）— <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.1%E7%A8%B3%E5%AE%9A%E7%89%88">发布页</a></summary>
+
+- **在线音乐页重做**：紧凑工具栏 + 发现 / 榜单双模式；卡片网格宽屏 3 列、1180px 以下 2 列、760px 以下单列
+- **双筛选**：按音源筛选（全部 / 五家平台）+ 按榜单类型筛选（飙升 / 热歌 / 新歌 / 华语 / 欧美 / ACG 等），跨平台比较同类榜单
+- **真实音源歌单**：发现页读取已安装音源的真实 `SourcePlaylist`（封面、创建者、曲目数、播放量），点击进入歌单详情，可播放全部与完整 TrackList 操作；音源无歌单能力时自动回退平台榜单
+- **快速切歌不再串扰**：`playToken` + `loadedTrackId` 双守卫，旧 deck 的 error / ended / pause 等事件全部校验当前曲目，不会污染新歌
+- **视觉与可读性收口**：顶部、舞台、底部播放栏统一 night-stage 色系（`--stage-*` 变量）；未知元数据中文兜底 + 完整 tooltip；进度条扩大热区并补焦点反馈；热门曲风与搜索历史分组、空状态明确
+- **质量**：smoke:app 298 项全量通过，新增在线页断言
+
+</details>
+
+<details>
 <summary><b>v0.4.0 稳定版 · 播放可靠性收口</b>（2026-10-31）— <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88">发布页</a></summary>
 
 - **播放倍速**：0.5× / 0.75× / 1.0× / 1.25× / 1.5× / 2.0× 六档，双 deck 同步、保持音高，重启后保留
@@ -207,7 +233,7 @@
 - **胶片模式**：颗粒、暗角、上下遮幅、冷暖 grade 与门闪，独立开关
 - **统一 SVG 图标**：核心操作不再依赖 Unicode 字形
 - **沉浸播放页与歌词效果升级**：歌词效果可覆盖（跟随主题 / 聚焦 / 纸张 / 水波 / 水墨 / 胶片字幕 / 霓虹）
-- 发布时为候选版；视觉一致性已由 v0.3.1 收口，当前稳定版为 v0.4.0
+- 发布时为候选版；视觉一致性已由 v0.3.1 收口，当前版本为 v0.4.2
 
 </details>
 
@@ -251,6 +277,7 @@
 - 播放倍速（v0.4.0）：0.5×–2.0× 六档，双 deck 同步、保持音高，设置重启后保留
 - 睡眠唤醒与设备恢复（v0.4.0）：系统睡眠自动暂停、唤醒按睡眠前状态恢复；输出设备断开自动回退系统默认输出
 - 单实例运行（v0.4.0）：重复启动自动聚焦已有窗口
+- 无界窗口（v0.4.2）：播放详情页窗口按钮默认隐藏，顶部 36px 热区 hover / focus 浮现；自定义拖动带帧节流与屏幕边界限制，双击热区最大化，关闭仍走托盘逻辑
 - 视觉一致性（v0.3.1）：三套页面动效节奏与统一动效令牌、语义阴影、统一空 / 加载 / 错误状态组件；设置页 5 组分区导航；频谱对数频段 + 峰值保持，唱盘拟真沟槽与唱针动作
 - 主题系统 2.0（v0.3.0）：10 套内置主题、Theme Schema v2、主题中心（实时预览 / 对比度提示 / 导入导出），旧版用户主题继续兼容
 - 胶片模式（v0.3.0）：颗粒、暗角、上下遮幅与冷暖色调，独立开关，低能耗自动降级
@@ -263,6 +290,7 @@
 - 脚本音源：导入 `.js` 或整包导入洛雪音源库 `user_api.json`，沙箱实跑预览后再安装
 - 音源管理即时生效：启用 / 禁用 / 排序 / 配置表单 / 连通性测试 / 后台健康检查
 - 聚合搜索可靠性（v0.4.0）：单音源截止时间与 TIMEOUT 结果行，慢源不再拖死整张结果表；同源结果自动去重并补齐封面 / 音质 / 播放地址；快速切歌时歌词有双重守卫，不会串到下一首
+- 在线音乐页（v0.4.1）：发现 / 榜单双模式、按音源与榜单类型双筛选、自适应卡片网格；真实音源歌单（SourcePlaylist）可进详情、播放全部；快速切歌 playToken + loadedTrackId 双守卫，旧音频事件不串曲
 
 ### 下载与管理
 
@@ -290,7 +318,7 @@
 
 <details>
 <summary><b>下载的文件怎么校验完整性？</b></summary>
-<br/>请只从本仓库的 Releases 页面下载官方版本，发布资产以 GitHub 托管为准。若某个版本的发布页附带 <code>SHA256SUMS.txt</code> 校验文件，可下载后比对 SHA-256 哈希确认文件完整（当前 v0.4.0 未附带校验文件）。
+<br/>请只从本仓库的 Releases 页面下载官方版本，发布资产以 GitHub 托管为准。当前 v0.4.2 与 v0.4.1 的发布页均附带 <code>SHA256SUMS.txt</code> 校验文件，下载后比对 SHA-256 哈希即可确认文件完整。
 </details>
 
 <details>
@@ -335,7 +363,7 @@ npm run verify       # 类型检查 + Lint + 全部冒烟测试 + 构建
 - [使用手册](docs/USER-GUIDE.md)：安装、导入、播放、歌词与音源的完整说明
 - [开发文档](docs/DEVELOPMENT.md)：架构、数据落盘位置、测试体系
 - [发布说明 v0.1.0](docs/RELEASE-NOTES-0.1.0.md)
-- [使用手册 v0.4.0](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/USER-GUIDE-0.4.0.md) · [发布说明 v0.4.0](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88/RELEASE-NOTES-0.4.0.md)（随 v0.4.0 发布页附带）
+- [使用手册 v0.4.2](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/USER-GUIDE-0.4.2.md) · [发布说明 v0.4.2](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/RELEASE-NOTES-0.4.2.md)（随 v0.4.2 发布页附带）
 - [音源运行时设计](docs/SOURCE-RUNTIME-DESIGN.md) · [视觉引擎](docs/visual-engine.md) · [洛雪对齐路线图](docs/LX-PARITY-ROADMAP.md)
 
 ## 🧱 技术栈

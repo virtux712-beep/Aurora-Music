@@ -10,6 +10,51 @@ Aurora Music 的所有重要改动都会记录在这里。
 - 2026-10-29：仓库呈现全面升级：极光头图、新版 README、文档中心、Issue / PR 模板、仓库简介与话题标签
 - 2026-10-29：内部优化：IPC 发送方校验补强、本地保存失败时给出提示并记录诊断、密钥存储方式如实标注、远程媒体令牌改为随机生成、列表选中性能优化、依赖小版本更新
 - 2026-10-31：README 大优化：新增项目信息面板与「版本特色」专区（五个版本逐版特色卡），下载区同步至 v0.4.0 稳定版，功能亮点补齐 v0.3.1 / v0.4.0 条目，文档中心补齐 v0.3.1 / v0.4.0
+- 2026-11-02：仓库同步至 v0.4.2：新增 [0.4.2] / [0.4.1] 条目，README 项目信息、下载区与「版本特色」专区补齐两个新版本（共七个版本逐版特色卡），文档中心补齐 v0.4.1 / v0.4.2 附带文档
+
+## [0.4.2] - 2026-11-02
+
+升级版 · 无界沉浸版。基于 v0.4.1，把注意力放到最后一层边界——窗口本身：窗口控制默认消失、需要时浮现，窗口区域与播放空间融为一体。完整说明见 [v0.4.2 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88)。
+
+### 新增
+
+- **无界窗口控制**：移除原生 `titleBarOverlay`，由 renderer 接管顶部 36px 全宽透明热区；播放详情页默认隐藏最小化 / 最大化 / 关闭按钮，鼠标移入热区 180ms 淡入、移出淡出，键盘 focus 同样可见；按钮 46 × 36px，关闭按钮 hover 使用 Windows 红色 `#c42b1c`
+- **自定义窗口拖动**：顶部热区保持 `no-drag` 以免吞掉 hover；pointerdown 记录屏幕坐标，pointermove 经受信任 IPC 移动窗口并以 requestAnimationFrame 节流，主进程按当前显示器 workArea 限制边界；双击顶部空白最大化 / 还原，最大化状态实时同步图标，关闭仍走关闭到托盘逻辑
+- 发布附带文档：`USER-GUIDE-0.4.2.md`、`RELEASE-NOTES-0.4.2.md`、`SHA256SUMS.txt` 随发布页提供
+
+### 改进
+
+- **播放详情页质感**：顶部歌曲信息胶囊加宽，标题 14px / 650 字重、歌手副标题 11px；右侧制作人员名单最大阅读宽度 720px、行高 1.85；播放栏歌名 13px、歌手 / 专辑 11px 并提供完整 tooltip；进度条、音量条增加键盘焦点环；`undefined / null / 空字符串` 统一中文兜底
+- **色彩统一**：窗口区域、播放详情页、底部播放栏共享同一套 night-stage 色彩逻辑，不再是三种深色拼接
+- 完整保留 v0.4.1 的在线音乐、真实歌单与快速切歌守卫等全部能力，支持从 v0.4.1 直接覆盖升级
+
+### 质量
+
+- 窗口控制专项 3/3 通过：renderer 接管三按钮与热区、IPC 真实最大化并还原、歌词页按钮默认隐藏且热区移入淡入 / 移出淡出
+- 包体 smoke 套件共 301 项；最终复跑 300/301，唯一剩余项为歌词自动滚动位置的环境采样波动，功能断言全部通过
+- smoke:theme 91/91、smoke:visual 88/88、check:a11y 8/8、release:verify 6/6；typecheck、lint、build 通过
+
+## [0.4.1] - 2026-11-02
+
+稳定版。以「在线音乐体验」和「播放可靠性」为核心的质量升级：在线音乐页从“能搜索”升级为可浏览、可发现、可进入歌单的入口。完整说明见 [v0.4.1 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.1%E7%A8%B3%E5%AE%9A%E7%89%88)。
+
+### 新增
+
+- **在线音乐页发现 / 榜单双模式**：紧凑工具栏集中标题、搜索框、模式切换、搜索模式与平台 Tab，移除在线页不需要的全局 Header；发现模式以自适应卡片网格浏览各平台实时榜单（宽屏 3 列、1180px 以下 2 列、760px 以下单列），点击卡片进入对应榜单
+- **双筛选**：按音源筛选（全部音源 + 五家平台）与按榜单类型筛选（飙升 / 热歌 / 新歌 / 原创 / 热评 / 抖音，及华语 / 粤语 / 欧美 / 韩语 / 日语 / ACG / 说唱 / 电音 / 古典），支持跨平台比较同类榜单
+- **真实音源歌单**：发现页读取已安装音源的真实 `SourcePlaylist`，卡片展示封面、创建者、曲目数、播放量；点击进入歌单详情，支持播放全部与 TrackList 播放 / 下一首 / 收藏 / 加歌单 / 下载；音源没有歌单能力时自动回退平台榜单
+- 发布附带文档：`USER-GUIDE-0.4.1.md`、`RELEASE-NOTES-0.4.1.md`、`SHA256SUMS.txt` 随发布页提供
+
+### 改进
+
+- **快速切歌守卫**：新增 `playToken` + `loadedTrackId` 双守卫，旧 `element.play()` 的失败不再把错误写到新曲目上；旧 deck 的 `error / ended / pause / waiting / playing / timeupdate` 事件全部校验当前曲目，不会串到新曲目
+- **播放详情页色彩统一**：新增共享舞台色变量（`--stage-accent / --stage-ink / --stage-surface / --stage-text / --stage-muted / --stage-line`），顶部、舞台、标签、底部播放栏统一 night-stage 色系，封面同色系光晕与标签收色
+- **可读性与兜底**：平台别名增加真实服务名 tooltip；热门曲风与搜索历史分组展示并补空状态；TrackList 与播放栏对 `undefined / null` 标题、歌手、专辑做中文兜底并提供完整 tooltip；播放进度条扩大可点击热区并补充焦点反馈
+
+### 质量
+
+- smoke:app 298 项全量通过，新增在线页断言（发现卡片存在、发现 / 榜单切换）
+- 在线页实测渲染发现卡片 40 张
 
 ## [0.4.0] - 2026-10-31
 
@@ -122,7 +167,9 @@ Aurora Music 的所有重要改动都会记录在这里。
 - **下载**：队列并发、断点续传、暂停 / 继续 / 重试，文件名模板，MP3 自动写入 ID3 标签（含封面）
 - **管理**：收藏、播放历史、歌单（JSON 导入导出）、音乐统计、完整备份 / 恢复；可选的本机只读 HTTP API（默认关闭，仅 127.0.0.1 + 令牌）
 
-[未发布]: https://github.com/virtux712-beep/Aurora-Music/compare/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88...HEAD
+[未发布]: https://github.com/virtux712-beep/Aurora-Music/compare/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88...HEAD
+[0.4.2]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88
+[0.4.1]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.1%E7%A8%B3%E5%AE%9A%E7%89%88
 [0.4.0]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88
 [0.3.1]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.3.1
 [0.3.0]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.3.0
