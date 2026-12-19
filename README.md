@@ -41,12 +41,12 @@
 
 ## ⬇️ 下载
 
-当前版本 **v6.0.0**（2026-12-19），适用于 Windows 10 / 11（x64）。同日发布的 **v5.0.0** 为上一版本，历史版本见 Releases。
+当前版本 **v6.0.0**（2026-12-19）——没有新功能，改的是一处接缝：渲染层与桌面桥的 32 处直连收成唯一注入点，桌面行为逐字不变。功能大版本是同日先发的 **v5.0.0**（UI 2.0、主题编辑器、全局快捷键、歌单导入、批量下载）。适用于 Windows 10 / 11（x64），历史版本见 Releases。
 
 <table align="center">
   <tr>
-    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Setup-6.0.0-x64.exe">⬇️ 下载安装版</a></h3>推荐 · NSIS 安装程序<br/>约 83 MB</td>
-    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Portable-6.0.0-x64.exe">⬇️ 下载便携版</a></h3>免安装 · 双击即用<br/>约 83 MB</td>
+    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Setup-6.0.0-x64.exe">⬇️ 下载安装版</a></h3>推荐 · NSIS 安装程序<br/>83.1 MB</td>
+    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Portable-6.0.0-x64.exe">⬇️ 下载便携版</a></h3>免安装 · 双击即用，不写注册表<br/>82.6 MB</td>
     <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases">📦 全部版本</a></h3>历史版本与发布说明<br/>GitHub Releases</td>
   </tr>
 </table>
@@ -55,10 +55,10 @@
 
 | 版本 | 说明 | 下载 |
 | --- | --- | --- |
-| **安装版** | NSIS 安装程序，推荐日常使用（约 83 MB） | [Aurora-Music-Setup-6.0.0-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Setup-6.0.0-x64.exe) |
-| **便携版** | 免安装绿色版，双击即用（约 83 MB） | [Aurora-Music-Portable-6.0.0-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Portable-6.0.0-x64.exe) |
-| **完整包** | zip 打包（约 168 MB） | [aurora-6.0.0.zip](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/aurora-6.0.0.zip) |
-| **校验文件** | 本版随发布附带，可比对 SHA-256 确认文件完整 | [SHA256SUMS.txt](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/SHA256SUMS.txt) |
+| **安装版** | NSIS 安装程序，写注册表、带卸载，推荐日常使用（83.1 MB） | [Aurora-Music-Setup-6.0.0-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Setup-6.0.0-x64.exe) |
+| **便携版** | 免安装绿色版，双击即用，不写注册表（82.6 MB） | [Aurora-Music-Portable-6.0.0-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/Aurora-Music-Portable-6.0.0-x64.exe) |
+| **完整包** | 安装版 + 便携版 + 源码包（2.49 MB）+ 使用手册/发布说明/版本对比文档，zip 打包（168 MB） | [aurora-6.0.0.zip](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/aurora-6.0.0.zip) |
+| **校验文件** | 覆盖完整包内全部 8 个文件；PowerShell 运行 `Get-FileHash .\Aurora-Music-Setup-6.0.0-x64.exe -Algorithm SHA256` 与之比对 | [SHA256SUMS.txt](https://github.com/virtux712-beep/Aurora-Music/releases/download/v6.0.0/SHA256SUMS.txt) |
 
 历史版本（v5.0.0 / v0.4.2 / v0.4.1 / v0.4.0 / v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0）见 [Releases](https://github.com/virtux712-beep/Aurora-Music/releases)；各版本的特色对比见下方 [🧭 版本特色](#-版本特色)。
 
@@ -66,13 +66,13 @@
 
 | 项目 | 内容 |
 | --- | --- |
-| 当前版本 | **v6.0.0**（2026-12-19 发布） |
+| 当前版本 | **v6.0.0**（2026-12-19 发布）· 桥接注入点收拢，功能与 v5.0.0 一致 |
 | 版本历程 | 共 9 个公开版本：v0.1.0（2026-09-18 首发）→ v0.2.0 → v0.3.0 → v0.3.1 → v0.4.0 → v0.4.1 → v0.4.2 → v5.0.0 → v6.0.0 |
 | 支持平台 | Windows 10 / 11（x64），提供安装版与便携版 |
-| 安装包体积 | 安装版约 83 MB · 便携版约 83 MB · 源码包约 2.2 MB |
+| 安装包体积 | 安装版 83.1 MB · 便携版 82.6 MB · 完整包 168 MB · 源码包 2.49 MB |
 | 技术栈 | Electron 34 · Vue 3 · TypeScript 5 · SQLite |
 | 功能完整度 | 52 / 52（功能状态全绿） |
-| 质量基线 | 包体 smoke 套件 301 项 · 窗口控制专项 3/3（v0.4.2 实测） · npm audit 0 漏洞（v0.4.0 实测） |
+| 质量基线 | 打包套件 310/310 · smoke 297 条 · check:bridge / check:shared 静态检查（v6.0.0 实测） |
 | 发布通道 | GitHub Releases（仅此官方渠道） |
 | 反馈渠道 | [Issues](https://github.com/virtux712-beep/Aurora-Music/issues)（Bug 报告 / 功能请求模板） |
 
@@ -169,12 +169,12 @@
 
 ## 🧭 版本特色
 
-九个公开版本，一条清晰的演进线：先把功能做全（v0.1.0–v0.2.0），再把视觉做透（v0.3.0–v0.3.1），可靠性收口（v0.4.0）、在线体验做实（v0.4.1）、窗口边界消失（v0.4.2），2026-12-19 连发 v5.0.0 与 v6.0.0 两个大版本。
+九个公开版本，一条清晰的演进线：先把功能做全（v0.1.0–v0.2.0），再把视觉做透（v0.3.0–v0.3.1），可靠性收口（v0.4.0）、在线体验做实（v0.4.1）、窗口边界消失（v0.4.2），再到界面与内容入口补完的 v5.0.0、为跨平台移植收拢桥接接缝的 v6.0.0。
 
 | 版本 | 发布日期 | 主题 | 状态 |
 | --- | --- | --- | --- |
-| **v6.0.0** | 2026-12-19 | 最新大版本（发布页附安装版/便携版/完整包与校验文件） | **当前版本** |
-| **v5.0.0** | 2026-12-19 | 大版本（发布页附安装版/便携版/完整包与校验文件） | 上一版本 |
+| **v6.0.0** | 2026-12-19 | 桥接接缝收拢：32 处 `window.aurora` 直连收成唯一注入点 + 静态检查锁住，功能零变化 | **当前版本** |
+| **v5.0.0** | 2026-12-19 | 正式大版本：UI 2.0 设计系统、主题编辑器、全局快捷键、桌面歌词排版、歌单导入、批量下载 | 上一版本 |
 | **v0.4.2** | 2026-11-02 | 无界沉浸：窗口控制消失术 | 升级版 |
 | **v0.4.1** | 2026-11-02 | 在线音乐体验与播放可靠性 | 稳定版 |
 | **v0.4.0** | 2026-10-31 | 播放可靠性与稳定性收口 | 稳定版 |
@@ -184,6 +184,30 @@
 | **v0.1.0** | 2026-09-18 | 首个公开版本 | 稳定版 |
 
 <details open>
+<summary><b>v6.0.0 · 桥接接缝收拢</b>（2026-12-19）— <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v6.0.0">发布页</a></summary>
+
+- **没有新功能，改的是一处接缝**：渲染层 8 个文件、32 处直连 `window.aurora` 收成 `services/aurora.ts` 里唯一注入点，补齐 cache / database / backup / diagnostics / httpApi / update 六个服务
+- **为什么值得单独发一版**：渲染层是纯 Vue（0 处 `electron` / `node:` 导入），绑住桌面的只有那 32 处直连；收拢后「换平台」从改 8 个视图变成替换一个函数
+- **静态检查锁住边界**：新增 `pnpm check:bridge`（renderer 只许经注入点访问桥）与 `pnpm check:shared`（shared 层不许出现 node/electron/process 等），均用「种违规文件确认被拦」验证
+- **移植结构准备**：音源访问策略下沉 `shared/sourcePolicy.ts`；平台能力表 `shared/capabilities.ts` 收敛散落的平台判断，Windows 上页面逐字不变
+- **质量**：打包套件 310/310 一条没改全绿、smoke 297 条、vue-tsc / tsc / eslint 全过——重构未改变行为的证据
+
+</details>
+
+<details>
+<summary><b>v5.0.0 · 正式大版本</b>（2026-12-19）— <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v5.0.0">发布页</a></summary>
+
+- **UI 2.0 设计系统**：独立设计令牌层统一圆角、间距、表面、发丝线、舞台色与玻璃层级，主题中心 / 设置页 / 沉浸歌词 / 播放栏共享同一套语言
+- **主题编辑器**：编辑名称、强调色、页面背景、面板色、正文色，保存为新的自定义主题并立即切换，不覆盖内置主题
+- **全局快捷键**：播放 / 暂停、上一首、下一首可录制组合键，带冲突检测、Esc 取消、恢复默认与持久化
+- **桌面歌词高级排版**：左 / 中 / 右对齐、双行开关、逐字动画开关、描边强度 0–3px，设置实时同步到歌词窗口
+- **歌单导入与批量下载**：JSON / 文本文件与 LX 分享链接导入（先预览匹配/缺失再写入）；音源歌单页与榜单页「下载全部」走真实下载队列
+- **窗口状态记忆 + 视觉同步修复**：位置 / 尺寸 / 最大化持久化；频谱先开页面后播放空白、attach 并发覆盖、胶片颗粒暂停抖动、唱片暂停仍宣称实时数据等问题修复
+- **质量**：包体回归 308/308，运行时依赖 0 增 0 删 0 升级，覆盖安装保留全部数据
+
+</details>
+
+<details>
 <summary><b>v0.4.2 升级版 · 无界沉浸</b>（2026-11-02）— <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88">发布页</a></summary>
 
 - **窗口消失术**：播放详情页默认隐藏最小化 / 最大化 / 关闭按钮；鼠标移入顶部 36px 全宽透明热区，控制按钮 180ms 淡入，移出淡出，键盘 focus 同样可见；关闭按钮 hover 使用 Windows 红色

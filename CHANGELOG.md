@@ -15,21 +15,50 @@ Aurora Music 的所有重要改动都会记录在这里。
 
 ## [6.0.0] - 2026-12-19
 
-最新大版本。完整说明见 [v6.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v6.0.0)。
+没有新功能，改的是一处接缝：渲染层与桌面桥之间的边界收成唯一注入点，桌面行为逐字不变。完整说明见 [v6.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v6.0.0)。
+
+### 改进
+
+- **桥接注入点收拢**：渲染层 8 个文件、32 处直连 `window.aurora` 收成 `src/renderer/src/services/aurora.ts` 一处；补齐 cache / database / backup / diagnostics / httpApi / update 六个服务，设置页 16 处直连全部改走服务
+- **新增静态检查**：`pnpm check:bridge` 锁住「只有注入点能碰桥」，`pnpm check:shared` 禁止 shared 层出现 node/electron/process/Buffer 等；两条均以种违规文件验证会被拦下
+- **移植结构准备**：音源访问策略下沉 `src/shared/sourcePolicy.ts`（安全边界全宿主共用一份判断）；平台能力表 `src/shared/capabilities.ts` 收敛散落的平台判断，Windows 页面逐字不变
+
+### 质量
+
+- 打包套件 310/310 一条未改全绿；smoke 297 条 / 12 组；vue-tsc、tsc(node)、eslint、check:bridge 全过
 
 ### 发布资产
 
-- 安装版 `Aurora-Music-Setup-6.0.0-x64.exe`、便携版 `Aurora-Music-Portable-6.0.0-x64.exe`、完整包 `aurora-6.0.0.zip`
-- 附 `SHA256SUMS.txt` 校验文件与 `README.md`
+- 安装版 `Aurora-Music-Setup-6.0.0-x64.exe`（83.1 MB）、便携版 `Aurora-Music-Portable-6.0.0-x64.exe`（82.6 MB）、完整包 `aurora-6.0.0.zip`（168 MB，含源码包 2.49 MB 与使用手册 / 发布说明 / 版本对比文档）
+- 附 `SHA256SUMS.txt`（覆盖完整包内全部 8 个文件）与发布包 `README.md`
 
 ## [5.0.0] - 2026-12-19
 
-大版本（同日先于 v6.0.0 发布）。完整说明见 [v5.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v5.0.0)。
+正式大版本（同日先于 v6.0.0 发布）：在 v0.4.2 可靠性基础上补完界面体系与内容入口，三套沉浸视觉接到真实音频分析。完整说明见 [v5.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v5.0.0)。
+
+### 新增
+
+- **UI 2.0 设计系统**：独立设计令牌层 `ui2.css` 统一圆角、间距、表面、发丝线、舞台色、玻璃层级
+- **主题编辑器**：设置 → 主题中心 → 编辑当前主题，可改名称 / 强调色 / 页面背景 / 面板色 / 正文色，保存为新自定义主题并立即切换
+- **全局快捷键**：播放 / 暂停、上一首、下一首，支持录制组合键、冲突检测、Esc 取消、恢复默认、持久化
+- **桌面歌词高级排版**：左 / 中 / 右对齐、双行开关、逐字动画开关、描边强度 0–3px，实时同步无需重启
+- **歌单导入**：JSON / 文本文件与 LX 分享链接，导入前预览可匹配与缺失数量，单曲失败不拖垮整单
+- **在线批量下载**：音源歌单页、榜单页「下载全部」逐首进入真实下载队列
+- **窗口状态记忆**：位置、尺寸、最大化状态持久化，恢复时校验落在可见屏幕内
+
+### 修复
+
+- 频谱「先开页面、后播放」时空白；频谱 attach 并发覆盖；胶片颗粒暂停后仍抖动；唱片暂停时仍宣称实时数据
+- 主题编辑器把 rgba 主题色存成黑色；桌面歌词字体 / 背景不透明度 / 始终置顶三项设置无入口；桌面歌词进度条冻结
+
+### 质量
+
+- 包体回归 308/308；运行时依赖 0 增 0 删 0 升级；覆盖安装保留曲库、收藏、歌单、历史、主题与设置
 
 ### 发布资产
 
-- 安装版 `Aurora-Music-Setup-5.0.0-x64.exe`、便携版 `Aurora-Music-Portable-5.0.0-x64.exe`、完整包 `aurora-5.0.0.zip`
-- 附 `SHA256SUMS.txt` 校验文件与 `README.md`
+- 安装版 `Aurora-Music-Setup-5.0.0-x64.exe`（83.1 MB）、便携版 `Aurora-Music-Portable-5.0.0-x64.exe`（82.6 MB）、完整包 `aurora-5.0.0.zip`（168 MB，含源码包 2.47 MB 与使用手册 / 发布说明 / 版本对比文档）
+- 附 `SHA256SUMS.txt`（覆盖完整包内全部 8 个文件）与发布包 `README.md`
 
 ## [0.4.2] - 2026-11-02
 
