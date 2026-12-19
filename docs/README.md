@@ -4,8 +4,10 @@
 
 | 文档 | 适合谁 | 内容 |
 | --- | --- | --- |
-| [更新日志](../CHANGELOG.md) | 所有用户 | 每个版本的改动说明与版本历史（v0.4.2 / v0.4.1 / v0.4.0 / v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0） |
+| [更新日志](../CHANGELOG.md) | 所有用户 | 每个版本的改动说明与版本历史（v6.0.0 / v5.0.0 / v0.4.2 / v0.4.1 / v0.4.0 / v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0） |
 | [使用手册](USER-GUIDE.md) | 所有用户 | 安装、导入本地音乐、播放与歌词、音源安装与管理、下载、备份恢复 |
+| [v6.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v6.0.0) | 所有用户 | 最新版本下载（安装版/便携版/完整包/校验文件） |
+| [v5.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v5.0.0) | 所有用户 | 上一版本下载 |
 | [使用手册 v0.4.2](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/USER-GUIDE-0.4.2.md) | 所有用户 | v0.4.2 的使用手册（随 v0.4.2 发布页附带） |
 | [发布说明 v0.4.2](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/RELEASE-NOTES-0.4.2.md) | 所有用户 | v0.4.2 的完整发布说明（随发布页附带） |
 | [使用手册 v0.4.1](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.1%E7%A8%B3%E5%AE%9A%E7%89%88/USER-GUIDE-0.4.1.md) | 所有用户 | v0.4.1 的使用手册（随 v0.4.1 发布页附带） |

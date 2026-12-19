@@ -10,7 +10,26 @@ Aurora Music 的所有重要改动都会记录在这里。
 - 2026-10-29：仓库呈现全面升级：极光头图、新版 README、文档中心、Issue / PR 模板、仓库简介与话题标签
 - 2026-10-29：内部优化：IPC 发送方校验补强、本地保存失败时给出提示并记录诊断、密钥存储方式如实标注、远程媒体令牌改为随机生成、列表选中性能优化、依赖小版本更新
 - 2026-10-31：README 大优化：新增项目信息面板与「版本特色」专区（五个版本逐版特色卡），下载区同步至 v0.4.0 稳定版，功能亮点补齐 v0.3.1 / v0.4.0 条目，文档中心补齐 v0.3.1 / v0.4.0
+- 2026-12-19：仓库同步至 v6.0.0 / v5.0.0：README 下载区、版本表、项目信息与文档中心更新，package.json 版本号对齐 6.0.0
 - 2026-11-02：仓库同步至 v0.4.2：新增 [0.4.2] / [0.4.1] 条目，README 项目信息、下载区与「版本特色」专区补齐两个新版本（共七个版本逐版特色卡），文档中心补齐 v0.4.1 / v0.4.2 附带文档
+
+## [6.0.0] - 2026-12-19
+
+最新大版本。完整说明见 [v6.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v6.0.0)。
+
+### 发布资产
+
+- 安装版 `Aurora-Music-Setup-6.0.0-x64.exe`、便携版 `Aurora-Music-Portable-6.0.0-x64.exe`、完整包 `aurora-6.0.0.zip`
+- 附 `SHA256SUMS.txt` 校验文件与 `README.md`
+
+## [5.0.0] - 2026-12-19
+
+大版本（同日先于 v6.0.0 发布）。完整说明见 [v5.0.0 发布页](https://github.com/virtux712-beep/Aurora-Music/releases/tag/v5.0.0)。
+
+### 发布资产
+
+- 安装版 `Aurora-Music-Setup-5.0.0-x64.exe`、便携版 `Aurora-Music-Portable-5.0.0-x64.exe`、完整包 `aurora-5.0.0.zip`
+- 附 `SHA256SUMS.txt` 校验文件与 `README.md`
 
 ## [0.4.2] - 2026-11-02
 
@@ -167,7 +186,9 @@ Aurora Music 的所有重要改动都会记录在这里。
 - **下载**：队列并发、断点续传、暂停 / 继续 / 重试，文件名模板，MP3 自动写入 ID3 标签（含封面）
 - **管理**：收藏、播放历史、歌单（JSON 导入导出）、音乐统计、完整备份 / 恢复；可选的本机只读 HTTP API（默认关闭，仅 127.0.0.1 + 令牌）
 
-[未发布]: https://github.com/virtux712-beep/Aurora-Music/compare/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88...HEAD
+[未发布]: https://github.com/virtux712-beep/Aurora-Music/compare/v6.0.0...HEAD
+[6.0.0]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v6.0.0
+[5.0.0]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v5.0.0
 [0.4.2]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88
 [0.4.1]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.1%E7%A8%B3%E5%AE%9A%E7%89%88
 [0.4.0]: https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.0%E7%A8%B3%E5%AE%9A%E7%89%88

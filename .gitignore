@@ -20,3 +20,10 @@ npm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
+
+# test / cache
+coverage/
+.cache/
+*.local
+.env.*
+!.env.example
