@@ -14,16 +14,12 @@
   <a href="https://github.com/virtux712-beep/Aurora-Music/releases"><img src="https://img.shields.io/github/v/release/virtux712-beep/Aurora-Music" alt="最新版本" /></a>
   <a href="https://github.com/virtux712-beep/Aurora-Music/releases"><img src="https://img.shields.io/github/downloads/virtux712-beep/Aurora-Music/total" alt="下载量" /></a>
   <a href="https://github.com/virtux712-beep/Aurora-Music/releases/tag/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88"><img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E7%89%88%E6%9C%AC-v0.4.2%20%E5%8D%87%E7%BA%A7%E7%89%88-2ea44f" alt="当前版本 v0.4.2 升级版" /></a>
-  <img src="https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-brightgreen" alt="npm audit 0 漏洞" />
-  <img src="https://img.shields.io/badge/Electron-34-47848F?logo=electron&logoColor=white" alt="Electron 34" />
-  <img src="https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white" alt="Vue 3" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6" alt="Windows 10 / 11" />
 </p>
 
 <p align="center">
-  <a href="#-项目信息"><b>📊 项目信息</b></a> ·
   <a href="#-下载"><b>⬇️ 下载安装</b></a> ·
+  <a href="#-项目信息"><b>📊 项目信息</b></a> ·
   <a href="#-三步开始"><b>🚀 三步开始</b></a> ·
   <a href="docs/USER-GUIDE.md"><b>📖 使用手册</b></a> ·
   <a href="#-版本特色"><b>🧭 版本特色</b></a> ·
@@ -43,6 +39,31 @@
   </tr>
 </table>
 
+## ⬇️ 下载
+
+当前版本 **v0.4.2 升级版 · 无界沉浸版**（2026-11-02），适用于 Windows 10 / 11（x64）。想求稳可选同日发布的 **v0.4.1 稳定版**（见下方版本特色）。
+
+<table align="center">
+  <tr>
+    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Setup-0.4.2-x64.exe">⬇️ 下载安装版</a></h3>推荐 · NSIS 安装程序<br/>约 82 MB</td>
+    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Portable-0.4.2-x64.exe">⬇️ 下载便携版</a></h3>免安装 · 双击即用<br/>约 82 MB</td>
+    <td align="center"><h3><a href="https://github.com/virtux712-beep/Aurora-Music/releases">📦 全部版本</a></h3>历史版本与发布说明<br/>GitHub Releases</td>
+  </tr>
+</table>
+
+> 官方宣传站：[auroramusic2026.byethost12.com](http://auroramusic2026.byethost12.com/) · [server1.yzz.me](https://server1.yzz.me/)（下载请以本仓库 Releases 为准）
+
+| 版本 | 说明 | 下载 |
+| --- | --- | --- |
+| **安装版** | NSIS 安装程序，推荐日常使用（约 82 MB） | [Aurora-Music-Setup-0.4.2-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Setup-0.4.2-x64.exe) |
+| **便携版** | 免安装绿色版，双击即用（约 82 MB） | [Aurora-Music-Portable-0.4.2-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Portable-0.4.2-x64.exe) |
+| **源码包** | 完整源码打包（约 2.2 MB） | [Aurora-Music-0.4.2-source.zip](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-0.4.2-source.zip) |
+| **校验文件** | 本版随发布附带，可比对 SHA-256 确认文件完整 | [SHA256SUMS.txt](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/SHA256SUMS.txt) |
+| **使用手册** | v0.4.2 随发布附带的用户手册 | [USER-GUIDE-0.4.2.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/USER-GUIDE-0.4.2.md) |
+| **发布说明** | v0.4.2 随发布附带的完整说明 | [RELEASE-NOTES-0.4.2.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/RELEASE-NOTES-0.4.2.md) |
+
+历史版本（v0.4.1 / v0.4.0 / v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0）见 [Releases](https://github.com/virtux712-beep/Aurora-Music/releases)；各版本的特色对比见下方 [🧭 版本特色](#-版本特色)。
+
 ## 📊 项目信息
 
 | 项目 | 内容 |
@@ -50,7 +71,7 @@
 | 当前版本 | **v0.4.2 升级版 · 无界沉浸版**（2026-11-02 发布） |
 | 版本历程 | 共 7 个公开版本：v0.1.0（2026-09-18 首发）→ v0.2.0 → v0.3.0 → v0.3.1 → v0.4.0 → v0.4.1 → v0.4.2 |
 | 支持平台 | Windows 10 / 11（x64），提供安装版与便携版 |
-| 安装包体积 | 安装版约 82 MB · 便携版约 82 MB · 源码包约 2.1 MB |
+| 安装包体积 | 安装版约 82 MB · 便携版约 82 MB · 源码包约 2.2 MB |
 | 技术栈 | Electron 34 · Vue 3 · TypeScript 5 · SQLite |
 | 功能完整度 | 52 / 52（功能状态全绿） |
 | 质量基线 | 包体 smoke 套件 301 项 · 窗口控制专项 3/3（v0.4.2 实测） · npm audit 0 漏洞（v0.4.0 实测） |
@@ -137,21 +158,6 @@
     </td>
   </tr>
 </table>
-
-## ⬇️ 下载
-
-当前版本 **v0.4.2 升级版 · 无界沉浸版**（2026-11-02），适用于 Windows 10 / 11（x64）：
-
-| 版本 | 说明 | 下载 |
-| --- | --- | --- |
-| **安装版** | NSIS 安装程序，推荐日常使用（约 82 MB） | [Aurora-Music-Setup-0.4.2-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Setup-0.4.2-x64.exe) |
-| **便携版** | 免安装绿色版，双击即用（约 82 MB） | [Aurora-Music-Portable-0.4.2-x64.exe](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-Portable-0.4.2-x64.exe) |
-| **源码包** | 完整源码打包（约 2.2 MB） | [Aurora-Music-0.4.2-source.zip](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/Aurora-Music-0.4.2-source.zip) |
-| **校验文件** | 本版随发布附带，可比对 SHA-256 确认文件完整 | [SHA256SUMS.txt](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/SHA256SUMS.txt) |
-| **使用手册** | v0.4.2 随发布附带的用户手册 | [USER-GUIDE-0.4.2.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/USER-GUIDE-0.4.2.md) |
-| **发布说明** | v0.4.2 随发布附带的完整说明 | [RELEASE-NOTES-0.4.2.md](https://github.com/virtux712-beep/Aurora-Music/releases/download/v0.4.2%E5%8D%87%E7%BA%A7%E7%89%88/RELEASE-NOTES-0.4.2.md) |
-
-历史版本（v0.4.1 / v0.4.0 / v0.3.1 / v0.3.0 / v0.2.0 / v0.1.0）见 [Releases](https://github.com/virtux712-beep/Aurora-Music/releases)；各版本的特色对比见下方 [🧭 版本特色](#-版本特色)。
 
 ## 🚀 三步开始
 
